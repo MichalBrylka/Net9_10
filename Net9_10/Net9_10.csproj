@@ -1,0 +1,57 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<LangVersion>latest</LangVersion>
+
+		<InterceptorsPreviewNamespaces>$(InterceptorsPreviewNamespaces);Net8;Net8.Features;Net8.Features.Generated</InterceptorsPreviewNamespaces>
+
+		<!--<JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>-->
+
+		<!--Be able to browse generated files-->
+		<EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+		<CompilerGeneratedFilesOutputPath>$(BaseIntermediateOutputPath)Generated</CompilerGeneratedFilesOutputPath>
+	</PropertyGroup>
+
+	<PropertyGroup>
+		<DebugSourceGenerators>false</DebugSourceGenerators>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<CompilerVisibleProperty Include="DebugSourceGenerators" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Using Include="Nemesis.Demos" />
+		<Using Include="Spectre.Console" />
+		<Using Include="System.Buffers" />
+		<Using Include="System.Diagnostics" />
+		<Using Include="System.Globalization" />
+		<Using Include="System.Numerics" />
+		<Using Include="System.Reflection" />
+		<Using Include="System.Runtime.CompilerServices" />
+		<Using Include="System.Text.Unicode" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="HtmlAgilityPack" Version="1.12.4" />
+		<PackageReference Include="ICSharpCode.Decompiler" Version="10.0.0.8079-preview1" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.10" />
+		<PackageReference Include="Nemesis.Demos" Version="1.0.34" />
+
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\ExternalLib\ExternalLib.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="Files\**\*.*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+</Project>

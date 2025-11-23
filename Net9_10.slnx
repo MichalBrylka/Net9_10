@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Aspire/" />
+  <Folder Name="/ProjectLessPrograms/">
+    <File Path="VulnerabilityScanner.cs" />
+  </Folder>
+  <Folder Name="/Solution items/" />
+  <Project Path="Benchmarks/Benchmarks.csproj" />
+  <Project Path="ExternalLib/ExternalLib.csproj" Id="12a93c87-9b62-4eb5-bae1-a53a285acff1" />
+  <Project Path="Net9_10/Net9_10.csproj" />
+  <Project Path="ProjectWithVulnerabilities/ProjectWithVulnerabilities.csproj" Id="f514576f-cc20-435a-98f9-1cc63b187452" />
+</Solution>

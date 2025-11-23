@@ -1,0 +1,1 @@
+﻿await new DemoRunner(title: "Net 9.0 + 10.0").Run(args);

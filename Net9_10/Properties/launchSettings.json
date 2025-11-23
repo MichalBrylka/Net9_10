@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Frameworks": {
+      "commandName": "Project",
+      "commandLineArgs": "\"--groups=['Framework .NET 10','Framework .NET 9']\""
+    },
+    "Language": {
+      "commandName": "Project",
+      "commandLineArgs": "\"--groups=['C# 13','C# 14']\""
+    }
+  }
+}
